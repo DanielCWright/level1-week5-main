@@ -3,25 +3,57 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Week 5 - Tuesday (Day 22) Practice</title>
+  <title>My Ted Talk About Learning to Code</title>
 
   <!-- Connect to the CSS file -->
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header>
-    <h1>Hello from day 22</h1>
+    <h1>My name is Daniel and I'm learning to code.</h1>
+    <p>Welcome to my Ted Talk about learning to code! I'll be hosting my first webinar in March of 2525. Anyone would be able to join, but servers do have capacity limits.</p>
+    <!--./cackles maniacally-->
     <!-- TODO: Add one useful h1 and a brief introduction. -->
   </header>
 
   <main>
+    <h2>Everyone's Experience Differs</h2>
+    <p>I took html coding about 20 years ago. It doesn't seem like it's changed too much, but it still seems to throw me more than a few curveballs. Remember not to compare your progress to others'.</p>
+    <h2>Learning Languages</h2>
+    <p>I learned some of the fundamentals, but we definitely didn't cover JavaScript at all. So, that's all pretty new to me. Just try to bring your most effective note taking method. Memorizing the plethora of available paths to accomplish the same task is, in my opinion, the greatest struggle you'll face on your journey to become a fluent speaker of machine languages.</p>
     <!-- TODO: Add at least two sections with h2 headings and useful content. -->
-     <p>This is the main content</p>
   </main>
-
+  <hr>
   <section>
-    <p>The div container or tag, is an HTML element that holds other elements</p>
-    <p>Useful VS Code extensions</p>
+    <h2>VS Code Plugins or Extensions</h2>
+    <p>There are several useful VS Code extensions. They are application add-ons that magnify or elaborate on an already highly capable development environment.</p>
+    <ul>
+      <li>Live Server</li>
+      <p> Launches a local preview of your webpage that auto-refreshes when you save.</p>
+      <li>Prettier</li>
+      <p>Automatically formats and indents your messy code.</p>
+      <li>Auto Rename Tag</li>
+      <p>Automatically updates the closing </p> tag when you edit the opening <p> tag.</p>
+      <li>Path Intellisense</li>
+      <p>Autocompletes file names when you link files like style.css or images</p>
+    </ul>
+    <hr>
+    <p>There are many funtional &lt;tags&gt; in html. Essential functional HTML tags include &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, &lt;article&gt;, &lt;form&gt;, &lt;input&gt;, &lt;button&gt;, &lt;a&gt;, and &lt;div&gt;. The div container or tag, is an HTML element that holds other elements</p>
+      <div class="registrationForm" id="registrationForm">
+      <h2>Register for the Webinar</h2>
+      <form id="webinarForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+          <hr>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <button type="submit">Register</button>
+      </form>
+    </div>
+    <p>Register for the webinar to learn more about my journey and experiences in learning to speak the language of machines.</p>
+    
+    
   </section>
 
   <footer>
@@ -29,6 +61,6 @@
   </footer>
 
   <!-- Connecting JavaScript -->
-  <script src="./script.js" type="text/javascript"></script>
+  <script src="script.js" type="text/javascript"></script>
 </body>
 </html>

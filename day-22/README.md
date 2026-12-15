@@ -15,13 +15,14 @@ Complete this separate page for Assignment 1. Choose fictional content different
 
 ## My explanation
 
-- Fictional activity and intended visitor: TODO
-- What `index.html` contributes: TODO
-- What `style.css` contributes: TODO
-- Element and CSS rule I inspected in DevTools: TODO
-- One responsive choice, where it is in my code, and why it helps: TODO
-- Any repair, retest, or unfinished part: TODO
+- Fictional activity and intended visitor: A webinar about coding, anyone who can register would be allowed.
+- What `index.html` contributes: a brief synopsis of the overarching theme and a potential registration form.
+- What `style.css` contributes: the soothing stylings of an easily distracted nerd of sorts, ./shrug
+- Element and CSS rule I inspected in DevTools: h2 in div 
+- One responsive choice, where it is in my code, and why it helps: width: min(75ch,90vw); uber code right here. it's in the body so it gets inherited by everything i think. the reason is so great is because it compares the two potential widths 75 characters or 90% of viewport width and it displays wichever of the two is smaller so on small screens the letters won't try breaking out of the box and on very large screen the character limits prevents the text from displaying in long lines across the entire screen which is apparently some kind of discomfort for people ./shrug
+- Any repair, retest, or unfinished part: the registration form is totally undone. it doesn't do anything at the moment, just looks pretty.
 
 ## How I opened the page
 
 TODO: Explain the local file route or the Codespaces preview command/path you actually used. Keep credentials and private preview links out of the repository.
+i clicked the index.html tab, clicked the wired globe graphic opening the integrated browser, made sure that tab was selected then clicked the ... at the top right of that window and selected open in external browser.

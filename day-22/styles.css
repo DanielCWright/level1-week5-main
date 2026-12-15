@@ -1,5 +1,47 @@
 /* TODO: Add your page's spacing, readable text, and responsive layout. */
 /* Check the result around 320px and 1280px wide. */
 body {
+  color: #818181;
+  background-color:#000000;
+  width: min(75ch,85vw);
+  margin: 0 auto;
+  text-align: center;
   font-family: Arial, sans-serif;
+  padding: 1rem;
+}
+html {
+  scrollbar-gutter: stable;    
+  scrollbar-width: thin;        
+  scrollbar-color: #818181 #000000; 
+}
+html::-webkit-scrollbar {
+  width: 8px;
+}
+html::-webkit-scrollbar-track {
+  background: #000000;
+}
+html::-webkit-scrollbar-thumb {
+  background-color: #818181;
+  border-radius: 4px;
+}
+html::-webkit-scrollbar-thumb:hover {
+  background-color: #a8a8a8;
+}
+li {
+  list-style: none;
+  list-style-position: inside;
+  text-indent: -0.7em;
+}
+li::before {
+  content: "• ";
+  color: #818181;
+}
+.registrationForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+.registrationForm > h2 {
+  color: #ffffff;
 }
