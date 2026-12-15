@@ -13,13 +13,13 @@ Complete this task for Assignment 1. Keep this folder inside the same public Wee
 
 ## My evidence
 
-- Fictional activity: TODO
-- Command I ran from the repository root: TODO
-- First observed output: TODO
-- Changed observed output: TODO
-- What saving does: TODO
-- What a local commit records: TODO
-- Why I push after committing: TODO
-- How I checked that GitHub has my final version: TODO
+- Fictional activity: a webinar
+- Command I ran from the repository root: node hello.js
+- First observed output: i changed it before i ran node the first time. sorry
+- Changed observed output: Hi, my ghasts are flabbered!
+- What saving does: i'm not sure what you mean about what saving does. i enabled auto save so my changes save immediately. i can only guess if you ran node without saving it wouldn't reflect the changes.
+- What a local commit records: all staged files
+- Why I push after committing: because git won't push changes you haven't committed
+- How I checked that GitHub has my final version: i looked at the code in the browser
 
 Replace all TODOs with truthful observations. Submit only the repository root URL to the two Moodle assignments when all required work is ready; this folder is not a separate upload.
