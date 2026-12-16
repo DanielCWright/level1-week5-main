@@ -1,6 +1,6 @@
 console.log("Hello from the browser");
 
-// The document object or DOM
+// The document object model or DOM
 // The DOM is an in-memory representation of the webpage
 console.log(document);
 

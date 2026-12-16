@@ -17,13 +17,13 @@ Complete this separate page for Assignment 1. Use your own fictional activity an
 
 ## My explanation
 
-- Fictional activity and why these two messages help a visitor: TODO
-- My button ID and paragraph ID: TODO
-- My Boolean variable and what each value means: TODO
-- My function name and the parameter it receives: TODO
-- Trace one activation from event to returned message to visible result: TODO
-- What `defer` helps with in this page: TODO
-- Any repair, retest, or unfinished part: TODO
+- Fictional activity and why these two messages help a visitor: they clarify that the button needs to be clicked or has been clicked
+- My button ID and paragraph ID: aButton - button id | clickButton - paragraph is
+- My Boolean variable and what each value means: my boolean variable is isClicked. true means you see the initial if condition until clicked. the else(false) triggers from the button event listener 'click' and toggles isClicked = !isclicked
+- My function name and the parameter it receives: function name getMessage | parameter isClicked
+- Trace one activation from event to returned message to visible result: #aButton- 'click' toggles - isClicked - getMessage(isClicked) becomes else(false) and messageParagraph.textContent displays the else string "You clicked the button!"
+- What `defer` helps with in this page: defer in the javascript link lets the page load before the js runs
+- Any repair, retest, or unfinished part: no.... i'd rather not lol
 
 ## How I opened the page
 
